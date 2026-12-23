@@ -1,7 +1,8 @@
-public class Truck extends Vehicle{
+public class Truck extends Vehicle {
     private double capacity;
     private int numAxles;
 
+    // Constructor: passes brand and year to Vehicle with super()
     public Truck(String brand, int year, double capacity, int numAxles) {
         super(brand, year);
         this.capacity = capacity;

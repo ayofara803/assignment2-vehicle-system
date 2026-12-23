@@ -1,3 +1,5 @@
+// Driver stores a person's name and license number.
+// One Driver object can be used by many vehicles.
 public class Driver {
     private String name;
     private String licenseNumber;
