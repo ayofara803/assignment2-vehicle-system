@@ -1,4 +1,4 @@
-public class Vehicle {
+public abstract class Vehicle {
     // protected: visible in this class and in its subclasses
     protected String brand;
     protected int year;
