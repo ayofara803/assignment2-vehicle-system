@@ -1,3 +1,4 @@
+// Main program: creates vehicles and drivers, then tests them with an array
 public class Main {
     public static void main(String[] args) {
         // 1. Create vehicles
